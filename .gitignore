@@ -68,3 +68,40 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# --- General ---
+node_modules/
+.DS_Store
+dist/
+build/
+*.log
+*.tmp
+
+# --- Ionic/Angular ---
+.ionic/
+.angular/
+www/
+src/assets/icon/
+*.apk
+*.aab
+*.ipa
+
+# --- Capacitor ---
+# Ignorar carpetas nativas si prefieres generarlas en cada máquina (recomendado)
+# Si prefieres subir ios/android, comenta estas dos líneas:
+android/
+ios/
+
+# --- IDEs y Configuración ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Entorno ---
+.env
+.env.local
+.env.*.local
